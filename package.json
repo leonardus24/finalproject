@@ -1,0 +1,13 @@
+{
+  "name": "orangehrm-cypress",
+  "version": "1.0.0",
+  "description": "Cypress automation for OrangeHRM Demo with POM and Intercept",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "cypress:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^12.17.4"
+  }
+}
